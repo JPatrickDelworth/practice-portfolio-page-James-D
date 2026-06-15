@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" type="text/css" href="styles.css">
     <link rel="script" type="script" href="script.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <title>J Patrick Delworth Portfolio</title>
 </head>
 <body>
@@ -17,12 +18,14 @@
     <header>
         <h1>J Patrick Delworth - Software Developer</h1>
         <h2>Learning to code, one bug at a time.</h2>
+        <br>
+        <img src="Bug Pic.png" alt="Bug" height="125">
     </header>
     <br><br>
     <main>
         <article>
             <div class = "highlight-list">
-            <h3>About Me</h3>
+            <h3><u>About Me</u></h3>
             <p>I'm an aspiring software developer searching for a discipline to dive into. Initially an animation major, I decided to pivot
                 to software development after graduation as I felt the objective nature of programming better fit my mental process. This isn't to say
                 I plan on quitting art altogether, but I plan on using my budding programming skills to augment art and combine it with programming
@@ -68,7 +71,8 @@
         </section>
         <br><br>
         <section>
-            <h4>Contact Me</h4>
+            <div class="highlight-list">
+            <h4><u>Contact Me</u></h4>
             <form action="/submit" method="POST">
                 <label for="name">Name:</label>
                 <input type="Text" id="name" name="name">
@@ -78,16 +82,36 @@
                 <label for="message">Message:</label>
                 <textarea></textarea>
                 <br><br>
-                <button type="submit">Submit</button>
+                <div class="button">
+                    <button type="submit">Submit</button>
+                </div>
                 
                 
             </form>
+            
         </section>
     </main>
 </main>
 <footer>
     <br>
-    <a href="https://www.linkedin.com/in/james-delworth-3b455a311/" target="_blank">LinkedIn</a> <a href="https://github.com/JPatrickDelworth" target="_blank">GitHub</a>
+    <div class="highlight-list">
+    <div class="wrapper">
+        <div class="icon linkedin">
+            <a href="https://www.linkedin.com/in/james-delworth-3b455a311/">
+                <span><i class="fa fa-linkedin"></i></span>
+            </a>
+        </div>
+        
+        <div class="icon github">
+            <a href="https://github.com/JPatrickDelworth">
+                <span><i class="fa fa-github"></i></span>
+            </a>
+        </div>
+
+
+
+
+    </div>
 </footer>
 </body>
 </html>
